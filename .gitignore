@@ -1,0 +1,19 @@
+# build output
+mod/build/
+mod/gen/imgui_bin.h
+mod/tools/elf2nso-bin
+test/harness
+test/harness_tsan
+*.o
+*.d
+
+# never commit game files or dumps
+*.nsp
+*.xci
+*.nca
+main.bin
+xrefs.npz
+relocs.npz
+**/extracted/
+exefs/main
+exefs/main.npdm
